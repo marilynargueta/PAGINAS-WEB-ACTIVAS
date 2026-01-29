@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="capadato/capadato.csproj" Id="5fe10f4c-3540-4cb7-a491-1806cf39ff5e" />
+  <Project Path="capanegocio/capanegocio.csproj" Id="b939d822-02de-4a4e-a1b6-1b7c5a065586" />
+  <Project Path="Presentacion1/Presentacion1.csproj" Id="98eb4c6a-74d1-48bc-b7ec-e01f4ed358c9" />
+</Solution>
